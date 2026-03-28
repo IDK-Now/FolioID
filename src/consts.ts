@@ -1,15 +1,15 @@
 export const SITE = {
   URL: "https://your_site.com",
-  TITLE: "Mono Lume",
+  TITLE: "Isobel D. King",
   DESCRIPTION:
-    "A full-stack developer with a strong focus on building fast, accessible, and maintainable web applications.",
+    "A Linux user who uses Python",
   EMAIL: "hi@monolume.com",
 };
 
 export const HOME = {
   TITLE: "Home",
   DESCRIPTION:
-    "A personal blog about coding, building projects, and figuring things out",
+    "Linux is an open source OS",
 };
 
 export const BLOG = {
